@@ -14,5 +14,10 @@ public class WelcomController {
 		return ResponseEntity.ok("Welcome to springboot app");
 	}
 	
+	@GetMapping("msg")
+	public ResponseEntity<String> msg(){
+		return ResponseEntity.ok("Welcome to springboot app message");
+	}
+	
 
 }
